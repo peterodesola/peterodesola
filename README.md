@@ -7,14 +7,26 @@
 </div>
 
 <!-- 🔗 Update these links with your own social media and contact information -->
+
+<!-- 🔗 Connect with me on my platforms -->
 <p align="center">
-  <a href="https://linkedin.com/in/peterodesola"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://medium.com/@peterodes27"><img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium">
-  <a href="mailto:peterodes27@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
+  <a href="https://linkedin.com/in/peterodesola">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://medium.com/@peterodes27">
+    <img src="https://img.shields.io/badge/Medium-Follow-black?style=for-the-badge&logo=medium" alt="Medium">
+  </a>
+  <a href="https://www.youtube.com/@LearnTechWithPeterO">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube">
+  </a>
+  <a href="mailto:peterodes27@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail" alt="Email">
+  </a>
 </p>
 
+
 ## 🚀 About Me 
-I am a Data Analyst and AI & Data Science professional focused on turning complex operational and healthcare datasets into clear, actionable insights for decision‑makers. I specialise in Python, SQL, Power BI and Excel, building end‑to‑end analytics workflows from data cleaning and modelling through to dashboards and narrative reporting. Recent projects include healthcare billing analytics, gender inequality index modelling, and biomedical text curation, all designed to support evidence‑based, public‑sector‑style decision making.
+I am a Data Analyst and AI & Data Science professional focused on turning complex operational and healthcare datasets into clear, actionable insights for decision‑makers. I specialise in Python, SQL, Power BI and Excel, building end‑to‑end analytics workflows from data cleaning and modelling through to dashboards and narrative reporting. Recent projects include Sales Analytics Project, Model Uncertainty Quantification: A Post Hoc Calibration Approach for Heart Disease Prediction, Enhancing Clinical Utility of AI Models in PCOS: Integrating Staged Modelling with uncertainty aware Triage and Conformal Prediction for Cost-Efficient Risk Stratification, Healthcare Billing Analytics, Gender Inequality Index Modelling, and Biomedical Text Curation, all designed to support evidence‑based, public‑sector‑style decision making.
 
 When I'm not working with data, I enjoy reading, playing piano, watching and playing football. I also enjoy playing chess and scrabble. I love the "aha!" moment when data reveals something new and useful.
 
